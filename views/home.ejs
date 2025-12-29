@@ -1,6 +1,10 @@
 <%- include("partials/header") %>
-<%- include("partials/navbar") %>
 
-<h1>Hello World</h1>
+<% let tag = "h4" %>
+<% let tags = [`<${tag}>`, `</${tag}>`] %>
+<% let fullHtmlNode = "<p class='text-primary'>I'm Erik Benton</p>" %>
+<%- tags[0] %><%= text %><%- tags[1] %>
+<%- fullHtmlNode %>
+<%= fullHtmlNode %>
     
 <%- include("partials/footer") %>
