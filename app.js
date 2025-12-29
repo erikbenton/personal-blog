@@ -1,9 +1,8 @@
 const express = require("express");
 const middleware = require("./utils/middleware");
 const path = require("path");
-
-const markdownReader = require("./utils/markdownReader");
-const Project = require("./models/Project");
+const projectsRouter = require("./controllers/projectsController");
+const blogsRouter = require("./controllers/blogs");
 
 const app = express();
 
@@ -22,10 +21,8 @@ app.get("/", (request, response) => {
   response.render("home", { text: "Hello World!" });
 });
 
-app.get("/workout", (req, res) => {
-  const markdown = markdownReader("projects/work-it-out-fe.md");
-  res.render("project", new Project(markdown));
-});
+app.use("/projects", projectsRouter);
+app.use("/blogs", blogsRouter);
 
 // Error handling
 app.use(middleware.unknownEndpoint);
