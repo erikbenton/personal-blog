@@ -1,4 +1,5 @@
 const logger = require("./consoleLogger");
+const NotFound = require("../models/NotFound");
 
 const requestLogger = (request, response, next) => {
   logger.info('Method', request.method);
@@ -20,7 +21,7 @@ const responseLogger = (request, response, next) => {
 }
 
 const unknownEndpoint = (request, response) => {
-  response.status(404).render("notFound", { endpoint: request.path });
+  response.status(404).render("notFound", new NotFound(request.path));
 }
 
 module.exports = {
