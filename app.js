@@ -26,5 +26,6 @@ app.use("/blogs", blogsRouter);
 
 // Error handling
 app.use(middleware.unknownEndpoint);
+app.use(middleware.errorHandler);
 
 module.exports = app;

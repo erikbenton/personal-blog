@@ -1,0 +1,12 @@
+[
+    {
+        "id": "work-it-out",
+        "title": "Work-It-Out",
+        "year": "2025",
+        "type": "personal",
+        "thumbnailImg": null,
+        "overview": "A workout creation and tracker app.",
+        "tags": ["BFF", "React", "ASP.NET Core", "Azure"],
+        "markdown": "work-it-out-fe.md"
+    }
+]

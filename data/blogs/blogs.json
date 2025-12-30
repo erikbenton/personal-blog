@@ -1,0 +1,11 @@
+[
+    {
+        "id": "docker-getting-started",
+        "title": "Docker: Getting Started",
+        "date": "12-30-2025",
+        "thumbnailImg": null,
+        "overview": "An introduction to Docker and what a developer might use it for.",
+        "tags": ["Docker", "Development", "Testing", "Deployment"],
+        "markdown": "docker-getting-started.md"
+    }
+]

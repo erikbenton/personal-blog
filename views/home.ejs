@@ -1,10 +1,36 @@
 <%- include("partials/header") %>
 
-<% let tag = "h4" %>
-<% let tags = [`<${tag}>`, `</${tag}>`] %>
-<% let fullHtmlNode = "<p class='text-primary'>I'm Erik Benton</p>" %>
-<%- tags[0] %><%= text %><%- tags[1] %>
-<%- fullHtmlNode %>
-<%= fullHtmlNode %>
-    
+<section class="overview bg-body-tertiary p-5">
+
+    <div class="introduction">
+        <div class="container-fluid">
+            <h1 class="display-6 mb-2">Erik Benton</h1>
+            <h2 class="display-5 fw-normal text-white">Software Engineer</h2>
+            <div class="row mt-4">
+                <div class="col-11 col-sm-10 col-lg-8">
+                    <p>Experienced in developing critical, user-centric virtual tools in order to automate business processes.</p>
+                    <p>My stack includes ASP.NET Core, React, Node, .NET Framework, and SQL. I bring experience in industrial manufacturing, financial technology, quality assurance, and mentoring junior engineers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="technical-skills mt-3">
+        <div class="container-fluid">
+            <h4>Technical skills</h4>
+            <p class="my-1"><span>Languages:</span> C#, JavaScript/TypeScript, Java, C, T-SQL, MySQL, PostgreSQL</p>
+            <p class="my-1"><span>Frameworks:</span> ASP.NET Core, React, Express, Bootstrap, EF Core, Spring Boot, Selenium, Playwright</p>
+            <p class="my-1"><span>Tools:</span> Git/GitHub/GitLab, Azure, TeamCity, Postman, SQL Server, Jira</p>
+        </div>
+    </div>
+</section>
+
+<section class="featured-projects">
+    <div class="projects-jumbo">
+        <h2>Featured Projects</h2>
+        <p>A selection of my projects.</p>
+        <a class="see-all-projects" href="/projects">See all</a>
+    </div>
+</section>
+
 <%- include("partials/footer") %>
