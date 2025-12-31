@@ -14,7 +14,14 @@
             
             <div class="col-4 info-panel">
                 <h4>View project</h4>
-                <a href="#">View live</a>
+                <% if (ejs.isDefined(liveLink)) { %>
+                    <a href="<%= liveLink %>">View live</a>
+                <% } %>
+                <% if (ejs.isDefined(thumbnailImg)) { %>
+                    <div>
+                        <img src="<%= thumbnailImg %>" />
+                    </div>
+                <% } %>
                 <div class="project-tags">
                     <% for (let tag of tags) { %>
                         <span class="badge tag"><%= tag %></span>

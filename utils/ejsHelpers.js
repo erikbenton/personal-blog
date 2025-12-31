@@ -1,5 +1,5 @@
 const isDefined = (property) => {
-  return typeof property !== "undefined";
+  return typeof property !== "undefined" && property !== null;
 };
 
 module.exports = {
