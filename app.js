@@ -3,6 +3,7 @@ const middleware = require("./utils/middleware");
 const path = require("path");
 const projectsRouter = require("./controllers/projects");
 const blogsRouter = require("./controllers/blogs");
+const ejsHelpers = require("./utils/ejsHelpers");
 
 const app = express();
 
@@ -15,6 +16,7 @@ app.use(middleware.requestLogger);
 // EJS folder configuration
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
+app.locals.ejs = ejsHelpers; // add helper functions to app for ejs
 
 // Routes/controllers
 app.get("/", (request, response) => {

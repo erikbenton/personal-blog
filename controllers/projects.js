@@ -15,7 +15,6 @@ projectsRouter.get("/", (req, res) => {
 projectsRouter.get("/:id", async (req, res) => {
   const { id } = req.params;
   const projectJson = projectsJson.find(p => p.id.toLowerCase() === id.toLowerCase());
-  console.log(projectJson);
   const markdown = await mdReader.readProjectFile(projectJson.fileName);
   res.render("project", Project.fromJson(projectJson, markdown));
 });

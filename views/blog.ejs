@@ -13,7 +13,7 @@
             </div>
             
             <div class="col-4 info-panel">
-                <% if (typeof thumbnailImg !== "undefined") { %>
+                <% if (ejs.isDefined(thumbnailImg)) { %>
                     <img src="<%= thumbnailImg %>" />
                 <% } %>
                 <div class="blog-tags">
