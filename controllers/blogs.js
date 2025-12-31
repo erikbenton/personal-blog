@@ -1,15 +1,22 @@
 const blogsRouter = require("express").Router();
 const mdReader = require("../utils/markdownReader");
 const Blog = require("../models/Blog");
+const blogsJson = require("../data/blogs/blogs.json");
 
 blogsRouter.get("/", (req, res) => {
-  res.render("blogs");
+  const blogs = blogsJson.map(b => {
+    const markdown = mdReader.readBlogFile(b.fileName);
+    return Blog.fromJson(b, markdown);
+  });
+
+  res.render("blogs", { blogs });
 });
 
-blogsRouter.get("/:fileName", async (req, res) => {
-  const { fileName } = req.params;
-  const markdown = await mdReader.readBlogFile(fileName + ".md");
-  res.render("blog", new Blog(markdown));
+blogsRouter.get("/:id", async (req, res) => {
+  const { id } = req.params;
+  const blogJson = blogsJson.find(b => b.id.toLowerCase() === id.toLowerCase());
+  const markdown = await mdReader.readBlogFile(blogJson.fileName);
+  res.render("blog", Blog.fromJson(blogJson, markdown));
 });
 
 module.exports = blogsRouter;

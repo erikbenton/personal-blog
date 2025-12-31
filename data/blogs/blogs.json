@@ -6,6 +6,6 @@
         "thumbnailImg": null,
         "overview": "An introduction to Docker and what a developer might use it for.",
         "tags": ["Docker", "Development", "Testing", "Deployment"],
-        "markdown": "docker-getting-started.md"
+        "fileName": "docker-getting-started.md"
     }
 ]

@@ -1,5 +1,31 @@
 <%- include("partials/header") %>
 
-<%- markdown %>
+<section class="projects-jumbo p-5">
+    <p class="text-capitalize"><%= year %> * <%= type %></p>
+    <h1><%= title %></h1>
+</section>
+
+<section class="project">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-8 markdown">
+                <%- markdown %>
+            </div>
+            
+            <div class="col-4 info-panel">
+                <h4>View project</h4>
+                <a href="#">View live</a>
+                <div class="project-tags">
+                    <% for (let tag of tags) { %>
+                        <span class="badge tag"><%= tag %></span>
+                    <% } %>
+                </div>
+                <div class="content-panel">
+                    <h4>Contents</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
     
 <%- include("partials/footer") %>

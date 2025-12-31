@@ -7,6 +7,6 @@
         "thumbnailImg": null,
         "overview": "A workout creation and tracker app.",
         "tags": ["BFF", "React", "ASP.NET Core", "Azure"],
-        "markdown": "work-it-out-fe.md"
+        "fileName": "work-it-out-fe.md"
     }
 ]

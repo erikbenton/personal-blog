@@ -7,3 +7,14 @@
 .technical-skills span {
     color: #dee2e6;
 }
+
+/* Footer */
+footer a {
+    text-decoration: none;
+    color: #dee2e6;
+    transition: color 150ms;
+}
+
+footer a:hover {
+    color: #3366a4;
+}

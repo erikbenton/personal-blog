@@ -1,7 +1,7 @@
 const express = require("express");
 const middleware = require("./utils/middleware");
 const path = require("path");
-const projectsRouter = require("./controllers/projectsController");
+const projectsRouter = require("./controllers/projects");
 const blogsRouter = require("./controllers/blogs");
 
 const app = express();
@@ -18,7 +18,7 @@ app.set("views", path.join(__dirname, "views"));
 
 // Routes/controllers
 app.get("/", (request, response) => {
-  response.render("home", { text: "Hello World!" });
+  response.render("home");
 });
 
 app.use("/projects", projectsRouter);

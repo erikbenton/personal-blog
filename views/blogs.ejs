@@ -1,5 +1,17 @@
 <%- include("partials/header") %>
 
 <h1>Bentech Blogs</h1>
+
+<div>
+    <ul>
+        <% for (let blog of blogs) { %>
+            <li>
+                <a href="<%= `/blogs/${blog.id}` %>">
+                    <%= blog.title %>
+                </a>
+            </li>
+        <% } %>
+    </ul>
+</div>
     
 <%- include("partials/footer") %>
