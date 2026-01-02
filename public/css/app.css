@@ -13,8 +13,29 @@
     text-decoration: none;
 }
 
-.projects-list img {
-    max-height: 300px;
+.home-project-card {
+    max-height: 250px;
+    overflow: hidden;
+}
+
+/* Contacts */
+.contact-links {
+    padding-left: 0;
+}
+
+.contact-links li {
+    list-style-type: none;
+}
+
+.contact-link {
+  color: inherit;
+  text-decoration: underline 0.15em transparent;
+  text-underline-offset: 0.2em;
+  transition: text-decoration-color 500ms;
+}
+
+.contact-link:hover {
+  text-decoration-color: #3366a4;
 }
 
 /* Footer */
