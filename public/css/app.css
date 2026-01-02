@@ -8,6 +8,15 @@
     color: #dee2e6;
 }
 
+/* Projects */
+.project-card-link {
+    text-decoration: none;
+}
+
+.projects-list img {
+    max-height: 300px;
+}
+
 /* Footer */
 footer a {
     text-decoration: none;

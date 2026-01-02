@@ -4,7 +4,7 @@
         "title": "Work-It-Out",
         "year": "2025",
         "type": "personal",
-        "thumbnailImg": null,
+        "thumbnailImg": "/images/work-it-out.png",
         "liveLink": "https://workitoutapp-hraketdwbte4fpbs.westus2-01.azurewebsites.net/",
         "overview": "A workout creation and tracker app.",
         "tags": ["BFF", "React", "ASP.NET Core", "Azure"],

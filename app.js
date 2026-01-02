@@ -1,6 +1,7 @@
 const express = require("express");
 const middleware = require("./utils/middleware");
 const path = require("path");
+const homeRouter = require("./controllers/home");
 const projectsRouter = require("./controllers/projects");
 const blogsRouter = require("./controllers/blogs");
 const ejsHelpers = require("./utils/ejsHelpers");
@@ -19,10 +20,7 @@ app.set("views", path.join(__dirname, "views"));
 app.locals.ejs = ejsHelpers; // add helper functions to app for ejs
 
 // Routes/controllers
-app.get("/", (request, response) => {
-  response.render("home");
-});
-
+app.use("/", homeRouter);
 app.use("/projects", projectsRouter);
 app.use("/blogs", blogsRouter);
 

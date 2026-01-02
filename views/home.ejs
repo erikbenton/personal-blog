@@ -26,10 +26,45 @@
 </section>
 
 <section class="featured-projects">
-    <div class="projects-header">
-        <h2>Featured Projects</h2>
-        <p>A selection of my projects.</p>
-        <a class="see-all-projects" href="/projects">See all</a>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="projects-header col-4">
+                <h2>Featured Projects</h2>
+                <p>A selection of my projects.</p>
+                <a class="see-all-projects" href="/projects">See all</a>
+            </div>
+            <div class="projects-list col-8">
+                <% if (projects.length > 0) { %>
+                    <ul>
+                        <% for (let project of projects) { %>
+                            <a class="project-card-link" href="<%= `/projects/${project.id}` %>">
+                                <div class="card">
+                                    <div class="row">
+                                        <div class="col-4">
+                                            <img src="<%= project.thumbnailImg %>" class="img-fluid rounded-start project-image" >
+                                        </div>
+                                        <div class="col-8">
+                                            <div class="card-body">
+                                                <p class="card-text text-capitalize"><%= `${project.year} • ${project.type}` %></p>
+                                                <h4 class="card-title">
+                                                    <%= project.title %>
+                                                </h4>
+                                                <div>
+                                                    <% for (let tag of project.tags) { %> 
+                                                        <span class="badge rounded-pill text-bg-secondary"><%= tag %></span>
+                                                    <% } %>
+                                                </div>
+                                                <p class="card-text"><%= project.overview %></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        <% } %>
+                    </ul>
+                <% } %>
+            </div>
+        </div>
     </div>
 </section>
 
