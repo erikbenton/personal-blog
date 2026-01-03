@@ -23,6 +23,9 @@ app.locals.ejs = ejsHelpers; // add helper functions to app for ejs
 app.use("/", homeRouter);
 app.use("/projects", projectsRouter);
 app.use("/blogs", blogsRouter);
+app.get("/contact", (req, res) => {
+  res.render("contact");
+});
 
 // Error handling
 app.use(middleware.unknownEndpoint);

@@ -7,5 +7,14 @@
         "overview": "An introduction to Docker and what a developer might use it for.",
         "tags": ["Docker", "Development", "Testing", "Deployment"],
         "fileName": "docker-getting-started.md"
+    },
+    {
+        "id": "asp-net-logging",
+        "title": "Logging in ASP.NET Core",
+        "date": "01-03-2026",
+        "thumbnailImg": null,
+        "overview": "How to create and configure a logger for an ASP.NET Core Web App.",
+        "tags": ["ASP.NET", "Logging", "Backend"],
+        "fileName": "asp-net-logging.md"
     }
 ]
