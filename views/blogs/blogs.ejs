@@ -1,0 +1,26 @@
+<%- include("../partials/header") %>
+
+<section class="blog-jumbo bg-body-tertiary p-5">
+    <h1>Blog</h1>
+</section>
+
+<div class="container-fluid">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+        <% for (let blog of blogs) { %>
+            <div class="col">
+                <a class="blog-card-link" href="<%= `/blogs/${blog.id}` %>">
+                    <div class="card blog-card">
+                        <img src="<%= blog.thumbnailImg %>" class="card-img-top">
+                        <div class="card-body">
+                            <p class="card-text"><%= blog.date %></p>
+                            <h5 class="card-title"><%= blog.title %></h5>
+                            <p class="card-text"><%= blog.overview %></p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        <% } %>
+    </div>
+</div>
+    
+<%- include("../partials/footer") %>

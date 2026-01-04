@@ -4,6 +4,7 @@ const path = require("path");
 const homeRouter = require("./controllers/home");
 const projectsRouter = require("./controllers/projects");
 const blogsRouter = require("./controllers/blogs");
+const contactsRouter = require("./controllers/contacts");
 const ejsHelpers = require("./utils/ejsHelpers");
 
 const app = express();
@@ -23,9 +24,7 @@ app.locals.ejs = ejsHelpers; // add helper functions to app for ejs
 app.use("/", homeRouter);
 app.use("/projects", projectsRouter);
 app.use("/blogs", blogsRouter);
-app.get("/contact", (req, res) => {
-  res.render("contact");
-});
+app.use("/contact", contactsRouter);
 
 // Error handling
 app.use(middleware.unknownEndpoint);

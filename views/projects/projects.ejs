@@ -1,0 +1,26 @@
+<%- include("../partials/header") %>
+
+<section class="portfolio-jumbo bg-body-tertiary p-5">
+    <h1>Projects</h1>
+</section>
+
+<div class="container-fluid">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+        <% for (let project of projects) { %>
+            <div class="col">
+                <a class="project-card-link" href="<%= `/projects/${project.id}` %>">
+                    <div class="card project-card">
+                        <img src="<%= project.thumbnailImg %>" class="card-img-top">
+                        <div class="card-body">
+                            <p class="card-text"><%= project.date %></p>
+                            <h5 class="card-title"><%= project.title %></h5>
+                            <p class="card-text"><%= project.overview %></p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        <% } %>
+    </div>
+</div>
+    
+<%- include("../partials/footer") %>

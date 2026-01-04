@@ -1,8 +1,8 @@
-<%- include("partials/header") %>
+<%- include("../partials/header") %>
 
-<section class="blogs-jumbo p-5">
+<section class="projects-jumbo p-5">
+    <p class="text-capitalize"><%= `${year} • ${type}` %></p>
     <h1><%= title %></h1>
-    <p class="text-capitalize"><%= date %></p>
 </section>
 
 <section class="project">
@@ -13,20 +13,26 @@
             </div>
             
             <div class="col-4 info-panel">
-                <% if (ejs.isDefined(thumbnailImg)) { %>
-                    <img src="<%= thumbnailImg %>" />
+                <h4>View project</h4>
+                <% if (ejs.isDefined(liveLink)) { %>
+                    <a href="<%= liveLink %>">View live</a>
                 <% } %>
-                <div class="blog-tags">
+                <% if (ejs.isDefined(thumbnailImg)) { %>
+                    <div>
+                        <img src="<%= thumbnailImg %>" />
+                    </div>
+                <% } %>
+                <div class="project-tags">
                     <% for (let tag of tags) { %>
                         <span class="badge tag"><%= tag %></span>
                     <% } %>
                 </div>
-                <div class="related-panel">
-                    <h4>Related</h4>
+                <div class="content-panel">
+                    <h4>Contents</h4>
                 </div>
             </div>
         </div>
     </div>
 </section>
     
-<%- include("partials/footer") %>
+<%- include("../partials/footer") %>

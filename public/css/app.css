@@ -18,6 +18,22 @@
     overflow: hidden;
 }
 
+.project-card img {
+    max-width: 250px;
+    overflow: hidden;
+}
+
+
+/* Blogs */
+.blog-card-link {
+    text-decoration: none;
+}
+
+.blog-card {
+    max-height: 250px;
+    overflow: hidden;
+}
+
 /* Contacts */
 .contact-links {
     padding-left: 0;
